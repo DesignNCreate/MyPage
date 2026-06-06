@@ -1,0 +1,31 @@
+:root {
+--ink: #14110F;
+--paper: #F4EFE6;
+--accent: #8B1E1E;
+}
+body {
+font-family: 'Inter', sans-serif;
+font-size: 16px;
+line-height: 1.6;
+color:  var(--accent);
+}
+h1 {
+font-size: 48px;
+font-weight: 700;
+line-height: 1.1;
+}
+.card {
+padding: 50px; /* inside space */
+margin: 100px; /* outside space */
+border: 1px solid #ddd;
+}
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.cards {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 14px;
+}
